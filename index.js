@@ -1,8 +1,9 @@
 const express = require('express')
 const app = express()
 const PORT = 3000
+import cors from 'cors'
 
-
+app.use(cors())
 
 const musicApi = [
   {artistName: "Anthem Worship, Genavevei Linkowski, Mass Anthem", albumName: "Praise", songTitle: "Gratitude", SongURL: "https://open.spotify.com/track/4C2kRAcdL001H9Wid1iFiH?si=44024084b1ea4e8a", songLength: "4:21"},
