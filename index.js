@@ -1,8 +1,7 @@
 const express = require('express')
+const cors = require('cors')
 const app = express()
 const PORT = 3000
-import cors from 'cors'
-
 app.use(cors())
 
 const musicApi = [
